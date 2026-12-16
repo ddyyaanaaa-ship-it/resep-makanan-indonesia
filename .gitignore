@@ -1,0 +1,17 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Cache indeks & stemming lokal
+cache_ir/
+
+# File sementara & cache Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# File editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
